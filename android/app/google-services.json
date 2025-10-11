@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "482510774317",
+    "project_id": "nadermessenger",
+    "storage_bucket": "nadermessenger.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:482510774317:android:306fa3c1629b187a2618a4",
+        "android_client_info": {
+          "package_name": "com.example.nadermessenger_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrccSEpqReoDetQS47QsQkc1uHirruVI0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:482510774317:android:0ebc149c1755e1ab2618a4",
+        "android_client_info": {
+          "package_name": "com.nader.nadermessenger_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrccSEpqReoDetQS47QsQkc1uHirruVI0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

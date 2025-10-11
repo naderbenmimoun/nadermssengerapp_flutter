@@ -1,7 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:nadermessenger_app/Screens/login_screen.dart';
+import 'package:nadermessenger_app/Screens/registration_screen.dart';
 import 'package:nadermessenger_app/widgets/my_button.dart';
 
 class WelcomeScreen extends StatefulWidget {
+  static const String screenRoute = 'welcome_screen';
+
   const WelcomeScreen({super.key});
 
   @override
@@ -36,12 +40,16 @@ class _WelcomeScreenState extends State<WelcomeScreen> {
             MyButton(
               color: Colors.yellow[900]!,
               title: 'Sign In',
-              onPressed: () {},
+              onPressed: () {
+                Navigator.pushNamed(context, SignInScreen.screenRoute);
+              },
             ),
             MyButton(
               color: Colors.blue[800]!,
-              title: 'Log In',
-              onPressed: () {},
+              title: 'Register',
+              onPressed: () {
+                Navigator.pushNamed(context, RegistrationScreen.screenRoute);
+              },
             ),
           ],
         ),
